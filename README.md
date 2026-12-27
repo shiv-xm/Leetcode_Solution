@@ -603,6 +603,7 @@
 | [0820-find-eventual-safe-states](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0820-find-eventual-safe-states) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/shiv-xm/Leetcode_Solution/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/shiv-xm/Leetcode_Solution/tree/master/1350-remove-sub-folders-from-the-filesystem) |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
 | [3645-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3645-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Breadth-First Search
 |  |
@@ -617,6 +618,7 @@
 | [0945-snakes-and-ladders](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0945-snakes-and-ladders) |
 | [1029-vertical-order-traversal-of-a-binary-tree](https://github.com/shiv-xm/Leetcode_Solution/tree/master/1029-vertical-order-traversal-of-a-binary-tree) |
 | [1424-maximum-candies-you-can-get-from-boxes](https://github.com/shiv-xm/Leetcode_Solution/tree/master/1424-maximum-candies-you-can-get-from-boxes) |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
 | [3645-maximize-the-number-of-target-nodes-after-connecting-trees-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3645-maximize-the-number-of-target-nodes-after-connecting-trees-ii) |
 ## Counting Sort
 |  |
@@ -804,8 +806,21 @@
 |  |
 | ------- |
 | [0820-find-eventual-safe-states](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0820-find-eventual-safe-states) |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
 ## Shortest Path
 |  |
 | ------- |
 | [0803-cheapest-flights-within-k-stops](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0803-cheapest-flights-within-k-stops) |
+## Graph Theory
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
 <!---LeetCode Topics End-->
