@@ -3,16 +3,16 @@ public:
     long long maxAlternatingSum(vector<int>& nums) {
         int n = nums.size();
 
-        vector<vector<long long>> dp(n + 1, vector<long long>(2, 0));
+        long long even = 0, odd = 0;
 
-        for (int i = 1; i <= n; i++) {
-            dp[i][0] = max(dp[i-1][1] - nums[i-1],
-                           dp[i-1][0]);
+        for (int i = 0; i < n; i++) {
+            long long newEven = max(odd - nums[i], even);
+            long long newOdd = max(even + nums[i], odd);
 
-            dp[i][1] = max(dp[i-1][0] + nums[i-1],
-                           dp[i-1][1]);
+            even = newEven;
+            odd = newOdd;
         }
 
-        return max(dp[n][0], dp[n][1]);
+        return max(even, odd);
     }
 };
