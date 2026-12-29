@@ -33,6 +33,7 @@
 | [0228-summary-ranges](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0274-h-index) |
+| [0300-longest-increasing-subsequence](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0414-third-maximum-number) |
@@ -215,6 +216,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0278-first-bad-version) |
+| [0300-longest-increasing-subsequence](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0367-valid-perfect-square](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0367-valid-perfect-square) |
@@ -355,6 +357,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0678-valid-parenthesis-string) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -842,4 +845,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
