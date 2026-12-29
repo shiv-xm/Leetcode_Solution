@@ -130,6 +130,7 @@
 | [3747-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3747-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3748-sort-matrix-by-diagonals](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3748-sort-matrix-by-diagonals) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -510,6 +511,7 @@
 | [3618-find-the-original-typed-string-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3618-find-the-original-typed-string-ii) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Combinatorics
 |  |
 | ------- |
