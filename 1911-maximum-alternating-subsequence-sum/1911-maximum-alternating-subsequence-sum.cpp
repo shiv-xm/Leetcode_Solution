@@ -1,33 +1,18 @@
 class Solution {
 public:
-    vector<vector<long long>> dp;
-
-    long long solve(int i, int flag, vector<int>& nums) {
-        int n = nums.size();
-
-        if (i >= n)
-            return 0;
-
-        if (dp[i][flag] != -1)
-            return dp[i][flag];
-
-        long long val = nums[i];
-
-        if (flag == 1)
-            val = -val;
-
-        long long take = val + solve(i + 1, 1 - flag, nums);
-
-        long long skip = solve(i + 1, flag, nums);
-
-        return dp[i][flag] = max(take, skip);
-    }
-
     long long maxAlternatingSum(vector<int>& nums) {
         int n = nums.size();
 
-        dp.assign(n, vector<long long>(2, -1));
+        vector<vector<long long>> dp(n + 1, vector<long long>(2, 0));
 
-        return solve(0, 0, nums);
+        for (int i = 1; i <= n; i++) {
+            dp[i][0] = max(dp[i-1][1] - nums[i-1],
+                           dp[i-1][0]);
+
+            dp[i][1] = max(dp[i-1][0] + nums[i-1],
+                           dp[i-1][1]);
+        }
+
+        return max(dp[n][0], dp[n][1]);
     }
 };
