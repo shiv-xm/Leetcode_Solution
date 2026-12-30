@@ -1,29 +1,18 @@
 class Solution {
 public:
-    int n;
-    vector<vector<int>> dp;
-
-    int solve(int i, int p, vector<int>& nums) {
-        if (i >= n) return 0;
-
-        if (dp[i][p+1] != -1)
-            return dp[i][p+1];
-
-        int take = 0;
-        int skip = solve(i+1, p, nums);
-
-        if (p == -1 || nums[i] > nums[p]) {
-            take = 1 + solve(i+1, i, nums);
-        }
-
-        return dp[i][p+1] = max(take, skip);
-    }
-
     int lengthOfLIS(vector<int>& nums) {
-        n = nums.size();
+        int n = nums.size();
+        vector<int> dp(n, 1);
+        int maxLis = 1;
 
-        dp.assign(n, vector<int>(n+1, -1));
-
-        return solve(0, -1, nums);
+        for(int i = 0; i < n; i++){
+            for(int j = 0; j < i; j++){
+                if(nums[j] < nums[i]){
+                    dp[i] = max(dp[i], dp[j] + 1);
+                }
+            }
+            maxLis = max(maxLis, dp[i]);
+        }
+        return maxLis;
     }
 };
