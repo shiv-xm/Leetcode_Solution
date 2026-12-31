@@ -835,6 +835,7 @@
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/0133-clone-graph) |
+| [1791-find-center-of-star-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/1791-find-center-of-star-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/shiv-xm/Leetcode_Solution/tree/master/2360-longest-cycle-in-a-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/shiv-xm/Leetcode_Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Kosaraju's Algorithm
